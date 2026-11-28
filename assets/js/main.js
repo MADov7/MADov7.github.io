@@ -1,5 +1,5 @@
 import * as THREE from "three";
-import { DATA } from "./data.js?v=4";
+import { DATA } from "./data.js?v=5";
 
 const { gsap, ScrollTrigger, Lenis } = window;
 gsap.registerPlugin(ScrollTrigger);
