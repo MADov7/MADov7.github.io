@@ -23,6 +23,40 @@ export const DATA = {
  },
  "certificates": [
   {
+   "n": "53",
+   "title": "Web Development with AI (UniCODE Program)",
+   "titleAr": "تطوير الويب بالذكاء الاصطناعي (برنامج UniCODE)",
+   "cat": "dev",
+   "kind": {
+    "ar": "شهادة إتمام دورة",
+    "en": "Course completion certificate"
+   },
+   "issuer": {
+    "ar": "CODED",
+    "en": "CODED"
+   },
+   "date": {
+    "ar": "نوفمبر 2026",
+    "en": "Nov 2026"
+   },
+   "sort": "2026-11-26",
+   "hours": null,
+   "instructor": null,
+   "credentialId": "35f065959d0dd381897da47421d39f7c",
+   "verify": "https://coded.kw/verify-certificate?code=35f065959d0dd381897da47421d39f7c",
+   "images": [
+    {
+     "src": "assets/certs/c53.jpg",
+     "thumb": "assets/certs/thumb/c53.jpg",
+     "w": 1131,
+     "h": 1600
+    }
+   ],
+   "groupImages": [],
+   "group": null,
+   "featured": 0
+  },
+  {
    "n": "07",
    "title": "CompTIA Cybersecurity Analyst+: Network Security Concepts",
    "titleAr": "CompTIA CySA+: مفاهيم أمن الشبكات",
@@ -43,7 +77,7 @@ export const DATA = {
    "hours": null,
    "instructor": null,
    "credentialId": null,
-   "verify": null,
+   "verify": "https://skillsoft.digitalbadges.skillsoft.com/45943ce9-2a72-4594-96a9-ee446686c0f0",
    "images": [],
    "groupImages": [
     {
@@ -83,7 +117,7 @@ export const DATA = {
    "hours": null,
    "instructor": null,
    "credentialId": null,
-   "verify": null,
+   "verify": "https://skillsoft.digitalbadges.skillsoft.com/282f22b4-4262-4137-8fa1-c6306b1959a5",
    "images": [],
    "groupImages": [
     {
@@ -123,7 +157,7 @@ export const DATA = {
    "hours": null,
    "instructor": null,
    "credentialId": null,
-   "verify": null,
+   "verify": "https://skillsoft.digitalbadges.skillsoft.com/7d7efb80-bd78-433a-a2e9-20d4c609b186",
    "images": [],
    "groupImages": [
     {
@@ -163,7 +197,7 @@ export const DATA = {
    "hours": null,
    "instructor": null,
    "credentialId": null,
-   "verify": null,
+   "verify": "https://skillsoft.digitalbadges.skillsoft.com/ad4602e2-9bf4-4648-a7ba-f808f8cc5596",
    "images": [],
    "groupImages": [
     {
@@ -203,7 +237,7 @@ export const DATA = {
    "hours": null,
    "instructor": null,
    "credentialId": null,
-   "verify": null,
+   "verify": "https://skillsoft.digitalbadges.skillsoft.com/fcb7f4d5-5247-4e2a-b8b4-6b2eb003b88d",
    "images": [],
    "groupImages": [
     {
@@ -243,7 +277,7 @@ export const DATA = {
    "hours": null,
    "instructor": null,
    "credentialId": null,
-   "verify": null,
+   "verify": "https://skillsoft.digitalbadges.skillsoft.com/02950473-44b7-4f7e-a374-d5ff4de9a399",
    "images": [],
    "groupImages": [
     {
@@ -283,7 +317,7 @@ export const DATA = {
    "hours": null,
    "instructor": null,
    "credentialId": null,
-   "verify": null,
+   "verify": "https://skillsoft.digitalbadges.skillsoft.com/387dc4b9-5bdc-4e09-9d82-f3f9e2af8bb7",
    "images": [],
    "groupImages": [
     {
@@ -323,7 +357,7 @@ export const DATA = {
    "hours": null,
    "instructor": null,
    "credentialId": null,
-   "verify": null,
+   "verify": "https://skillsoft.digitalbadges.skillsoft.com/1aefc21c-d898-4575-8a58-54af1c63f931",
    "images": [],
    "groupImages": [
     {
@@ -374,7 +408,7 @@ export const DATA = {
    ],
    "groupImages": [],
    "group": null,
-   "featured": 0
+   "featured": 1
   },
   {
    "n": "15",
@@ -397,7 +431,7 @@ export const DATA = {
    "hours": null,
    "instructor": null,
    "credentialId": null,
-   "verify": null,
+   "verify": "https://skillsoft.digitalbadges.skillsoft.com/8930e1b5-d98d-42fc-830d-1aa642d8840b",
    "images": [],
    "groupImages": [
     {
@@ -448,7 +482,7 @@ export const DATA = {
    ],
    "groupImages": [],
    "group": null,
-   "featured": 1
+   "featured": 2
   },
   {
    "n": "05",
@@ -516,7 +550,7 @@ export const DATA = {
    ],
    "groupImages": [],
    "group": null,
-   "featured": 6
+   "featured": 7
   },
   {
    "n": "39",
@@ -550,7 +584,7 @@ export const DATA = {
    ],
    "groupImages": [],
    "group": null,
-   "featured": 5
+   "featured": 6
   },
   {
    "n": "38",
@@ -618,7 +652,7 @@ export const DATA = {
    ],
    "groupImages": [],
    "group": null,
-   "featured": 4
+   "featured": 5
   },
   {
    "n": "46",
@@ -958,7 +992,7 @@ export const DATA = {
    ],
    "groupImages": [],
    "group": null,
-   "featured": 2
+   "featured": 3
   },
   {
    "n": "01",
@@ -1026,7 +1060,7 @@ export const DATA = {
    ],
    "groupImages": [],
    "group": null,
-   "featured": 3
+   "featured": 4
   },
   {
    "n": "19",
@@ -1060,7 +1094,7 @@ export const DATA = {
    ],
    "groupImages": [],
    "group": null,
-   "featured": 7
+   "featured": 8
   },
   {
    "n": "27",
